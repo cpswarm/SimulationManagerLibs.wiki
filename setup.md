@@ -11,3 +11,5 @@ Be sure you have installed the BND tool and [Java 8](http://www.oracle.com/techn
 sudo apt-get update
 sudo apt-get install bnd
 ```
+
+After have setup the environment you can follow this (guide)[development) to import the libraries in your IDE to modify them.
