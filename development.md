@@ -5,7 +5,7 @@ Help-> Eclipse Markerplace-> search 'Bndtools'-> Installed->Restart Eclipse.
 
 Clone and import all sub-projects in eclipse.
 ``` bash
-git clone https://git.pertforge.ismb.it/rzhao/cpswarm-common.git
+git clone https://github.com/cpswarm/SimulationManagerLibs.git
 In Eclipse: Import-> Existing Projects into Workspace-> Select the cpswarm-common-> Copy projects into workspace-> Finish;
             Window-> Show View-> Other-> Bndtools-> Repositories.
 ```
