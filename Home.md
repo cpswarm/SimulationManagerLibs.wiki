@@ -39,6 +39,7 @@ This is a dependency bundle of the be.iminds.iot.simulator.gazebo project, it co
 CPSwarm extension: these classes have been generated form the services provided by Gazebo 7.x version 
 and replace the one of the original bundle that are not compatible with this version of Gazebo.
 
+## How to use the bundles 
 
 You can follow this [guide](setup) to setup the environment and this [one](development) to import them in the IDE and modify them. Finally, this [guide](deployment) explains how to deploy the libraries after an update.
 
